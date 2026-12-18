@@ -1,0 +1,119 @@
+# SBA Communications (SBAC) valuation inputs. $ in millions except per-share data.
+# Valuation date 7 October 2026 (official close). Balance sheet 30 June 2026, pro forma for the
+# 23 July 2026 $3.5bn senior note issuance.
+
+corrections:            # set all to false to reproduce the original 7 October 2026 valuation
+  terminal_timing: true       # discount terminal value consistently with mid-year cash flows
+  stock_compensation: true    # charge non-cash compensation as an economic cost
+  terminal_refinancing: true  # reprice all below-market debt in the terminal cash flow
+
+market:
+  price: 170.38
+  class_a_shares: 106.088
+  dilutive_shares: 0.2
+  stub_days: 99
+  dividend_paid_in_stub: 1.25
+  nci: 85.2
+
+outlook_2026:           # Q2-2026 outlook midpoints (8-K, 3 August 2026)
+  domestic_revenue_2025: 1866
+  domestic_bridge: {new_leases: 35, escalators: 51.5, sprint_churn: -55.5, echostar_churn: -56,
+                    regular_churn: -22.5, non_organic: 4, straight_line: 3.5, other: -6}
+  international_revenue_2025: 705
+  international_bridge: {new_leases: 20, escalators: 21, regular_churn: -38, non_organic: 82,
+                         straight_line: 4, fx: 39, other: 10.5}
+  tower_cash_flow: 2101
+  services_revenue: 200
+  adjusted_ebitda: 1930
+  net_cash_interest: 494
+  non_discretionary_capex: 70
+  affo: 1294
+  diluted_shares: 106.3
+  domestic_tcf_margin: 0.834
+
+forecast:               # 2027E-2031E
+  years: [2027, 2028, 2029, 2030, 2031]
+  us:
+    escalator: [0.028, 0.028, 0.028, 0.028, 0.028]
+    new_leasing: [0.019, 0.020, 0.022, 0.024, 0.024]
+    churn: [0.012, 0.012, 0.012, 0.012, 0.012]
+    sprint_churn: [10, 0, 0, 0, 0]
+    echostar_churn: [0, 0, 0, 0, 0]
+    growth_capex: [40, 60, 60, 60, 60, 60]        # 2026E-2031E
+    capex_revenue_yield: 0.07
+    new_site_margin: 0.80
+    site_cost_growth: 0.02
+  international:
+    escalator: [0.030, 0.030, 0.030, 0.030, 0.030]
+    new_leasing: [0.028, 0.030, 0.030, 0.030, 0.030]
+    churn: [0.040, 0.030, 0.025, 0.025, 0.025]
+    fx: [-0.015, -0.015, -0.015, -0.015, -0.015]
+    growth_capex: [340, 300, 300, 300, 300, 300]  # 2026E-2031E
+    capex_revenue_yield: 0.12
+    new_site_margin: 0.65
+    site_cost_growth: 0.035
+  augmentation_and_land_capex: [85, 87.6, 90.2, 92.9, 95.7, 98.5]   # 2026E-2031E
+  maintenance_capex_growth: 0.043
+  sga_growth: 0.03
+  services_gross_margin: 0.21
+
+capital:
+  cash: 570
+  cash_yield: 0.04
+  target_leverage: 6.4
+  dividend_2026: 5.0
+  dividend_growth: 0.05
+  shares_issued_per_year: 0.4
+  stock_compensation_2025: 75.7     # FY2025 10-K
+  stock_compensation_growth: 0.03
+
+debt:                   # name, principal, coupon, repayment date (decimal year), secured
+  - [2020-2C Tower Securities, 600, 0.02328, 2028.03, true]
+  - [2021-1C Tower Securities, 1165, 0.01631, 2026.86, true]
+  - [2021-2C Tower Securities, 895, 0.01840, 2027.27, true]
+  - [2021-3C Tower Securities, 895, 0.02593, 2031.77, true]
+  - [2022-1C Tower Securities, 850, 0.06599, 2028.03, true]
+  - [2024-1C Tower Securities, 1450, 0.04831, 2029.77, true]
+  - [2024-2C Tower Securities, 620, 0.04654, 2027.77, true]
+  - [3.875% Senior Notes 2027, 1500, 0.03875, 2027.12, false]
+  - [3.125% Senior Notes 2029, 1500, 0.03125, 2029.08, false]
+  - [4.875% Senior Notes 2030, 1350, 0.04875, 2030.04, false]
+  - [5.150% Senior Notes 2031, 1350, 0.05150, 2031.54, false]
+  - [5.450% Senior Notes 2033, 800, 0.05450, 2033.54, false]
+
+discount_rate:
+  risk_free: 0.0528
+  equity_risk_premium: 0.0417
+  regression_beta: 1.009
+  peer_regression_beta: {AMT: 0.876, CCI: 0.945}
+  regression_weight: 0.6
+  debt_spread: 0.0082
+
+terminal:
+  growth: 0.03
+  capital_free_growth: 0.015
+  return_on_new_capital: 0.09
+
+nav:
+  us_cap_rate: 0.055
+  international_cap_rate: 0.09
+  services_multiple: 6
+  sga_multiple: 12
+
+peers:                  # 7 October 2026 close; balance sheets 30 June 2026
+  AMT: {price: 166.18, shares: 466.265, debt: 37190, cash: 1762.5, nci: 6532.8, ebitda_2027: 7510,
+        affo_ps_2026: 11.085, dividend: 7.16}
+  CCI: {price: 69.01, shares: 426.0, debt: 18353, cash: 1042, nci: 0, ebitda_2027: 2746,
+        affo_ps_2026: 4.59, dividend: 4.25}
+comps:
+  sbac_ebitda_2027_consensus: 1997
+  discount: {low: -0.10, central: -0.05, high: 0.0}
+
+market_expectations:
+  management_refinancing_rate: 0.0525
+  consensus_affo_ps_2028: 12.70     # Raymond James, 5 October 2026 (single-broker proxy)
+
+scenarios:              # shifts apply to 2027E-2031E
+  bear: {new_leasing: -0.0105, churn: 0.003, intl: -0.01, refinancing: 0.07, growth: 0.025, ke_shift: 0.005}
+  base: {}
+  bull: {new_leasing: 0.005, churn: -0.002, intl: 0.005, refinancing: 0.055, growth: 0.0325, ke_shift: -0.005}

@@ -8,6 +8,14 @@ Personal site and writing: [kammablogs.com](https://kammablogs.com)
 
 ## Projects
 
+### SBA Communications Valuation
+
+Equity research on SBA Communications (NASDAQ: SBAC) and the tower REIT industry, dated 7 October 2026. A cost-of-equity DCF, net asset value, comparable companies and reverse DCF are built in Excel and reproduced in Python. After correcting three errors found in the original model, intrinsic value is $179.27 against a $170.38 share price.
+
+[View on GitHub](https://github.com/skamma21/Kammablogs/tree/main/SBA%20Communications%20Valuation) &nbsp;|&nbsp; [Research report (PDF)](SBA%20Communications%20Valuation/report/SBAC_Equity_Research.pdf)
+
+---
+
 ### XGBoost Market Crash Detector
 
 A machine learning model that predicts whether the S&P 500 will trend bullish or bearish over the next three months. Rather than making binary crash calls, it scores market conditions on a continuous scale from -100 to +100.

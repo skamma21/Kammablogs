@@ -1,0 +1,5 @@
+step,intrinsic_value,forward_value,total_return,nav,intrinsic_change
+Original model (7 October 2026),188.929022,201.006068,0.210198,186.520311,0.000000
+Terminal value timing,195.112517,207.905794,0.250694,186.520311,6.183495
+Stock-based compensation,182.803242,194.882167,0.174256,177.717323,-12.309275
+Terminal refinancing of low-coupon debt,179.269758,190.941453,0.151127,177.717323,-3.533484

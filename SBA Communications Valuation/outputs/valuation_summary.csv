@@ -1,0 +1,16 @@
+metric,value
+cost_of_equity,0.094847
+terminal_growth,0.030000
+refinancing_rate,0.061000
+pv_explicit,5523.414922
+terminal_cash_flow,1346.361026
+terminal_value,20762.060662
+pv_terminal,13197.842484
+equity_value,18721.257406
+terminal_share,0.704966
+intrinsic_value,179.269758
+upside,0.052176
+forward_value,190.941453
+forward_dividends,5.187500
+total_return,0.151127
+net_asset_value,177.717323
