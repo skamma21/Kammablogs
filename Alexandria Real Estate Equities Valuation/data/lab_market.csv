@@ -1,0 +1,21 @@
+datapoint,value,unit,period,source_id,definition,inputs_affected
+Boston - CBRE vacancy,0.287,%,Q2 2026,S13,Vacant space / inventory (CBRE),"L04, L19-L21, W01"
+Boston - CBRE availability,0.328,%,Q2 2026,S13,"Incl. space marketed but occupied, sublease","L04, L19"
+Boston - CBRE net absorption,4.141,000 SF,Q2 2026,S13,Roughly flat demand,L04
+Boston - JLL vacancy,0.337,%,Q2 2026,S17,JLL definition differs from CBRE (inventory base),L04
+Boston - JLL leasing 1H26,2400,000 SF,1H 2026,S17,"Gross leasing, not net absorption",L04
+Boston - Colliers availability,0.347,%,Q1 2026,S18,16.2 msf direct + 4.0 msf sublease,"L19, L21"
+Bay Area - CBRE vacancy,0.311,%,Q2 2026,S14,,"L21, W01"
+Bay Area - CBRE net absorption,-679,000 SF,Q2 2026,S14,Negative absorption,"L04, L21"
+Bay Area - CBRE asking rent,5.46,$/SF/mo NNN,Q2 2026,S14,"Asking, not effective (pre-concession)","L05, L21"
+San Diego - C&W vacancy,0.269,%,Q2 2026,S15,Cycle high,"L19, L21"
+San Diego - Savills vacancy,0.281,%,Q2 2026,S16,Different inventory base vs C&W,L19
+ARE Boston occupancy vs ARE-measured market,0.83,%,2Q26,S01 p.xxi,ARE proprietary market database: market 74.6%,W01
+ARE San Diego occupancy vs market,0.899,%,2Q26,S01 p.xxi,Market 78.2%,W01
+ARE SF Bay occupancy vs market,0.831,%,2Q26,S01 p.xxi,Market 74.4%,W01
+Biopharma VC (US) 1H26,16.3,$bn,1H 2026,S19,235 rounds; 13 IPOs raising $5.0bn,L04 (lagged 9-12m)
+Biotech funding total Q2 (TD Cowen),34.3,$bn,Q2 2026,S21,4th straight quarter of growth; seed/Series A weak,L04 bull
+Massachusetts VC 1H26 (MassBio),3.5,$bn,1H 2026,S22,+25% y/y,L04
+ARE free rent granted (TTM),1.5,months/yr,TTM 2Q26,S01 p.22,Months per year of term,"L03, L07"
+ARE renewal cash spread 2Q26,-0.043,%,2Q26,S01 p.22,Guide 2026: -15% to -7%,L10
+ARE new-lease rate 2Q26 (prev. vacant/dev),33.55,$/RSF/yr,2Q26,S01 p.22,29.2% adv-tech leases at lower rates,L05

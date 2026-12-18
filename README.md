@@ -46,6 +46,14 @@ The pipeline was developed and validated on a full NBA game (GSW @ OKC, February
 
 ---
 
+### Alexandria Real Estate Equities Valuation
+
+Equity research on Alexandria Real Estate Equities (NYSE: ARE), a life science laboratory REIT. It links biotech financing conditions to lab space demand and asset values through a lease-level forecast, DCF, NAV, cap rate, peer and reverse valuations, with bear, base and bull scenarios. Includes an audited Excel model, a Python implementation that reconciles to it, and a research report.
+
+[View on GitHub](https://github.com/skamma21/Kammablogs/tree/main/Alexandria%20Real%20Estate%20Equities%20Valuation)
+
+---
+
 ## Skills
 
 Python, Machine Learning, XGBoost, Computer Vision (YOLOv8), Financial Modeling, SQL, React, NumPy, Pandas, OpenCV, FFmpeg

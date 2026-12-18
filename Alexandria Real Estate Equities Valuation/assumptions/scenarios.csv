@@ -1,0 +1,152 @@
+id,input,unit,bear,base,bull,source,rationale
+G01,"Entry share price (close 9/30/26, ex-3Q26 dividend)",$/sh,47.46,47.46,47.46,S10,Reported close; ex-div 9/30
+G02,Diluted shares for FFO (2Q26),mm,171.21,171.21,171.21,S01 p.12,FFO-diluted weighted shares 2Q26
+G03,Common shares outstanding 6/30/26,mm,170.729,170.729,170.729,S01 p.16,Used for dividends
+G04,Share creep per quarter (equity comp),mm,0.075,0.075,0.075,E01,~0.3mm/yr vest; no buybacks or equity issuance assumed
+G05,10-yr US Treasury (risk-free),%,0.051,0.051,0.051,S12,9/23/26 close 5.11%; 9/30 not retrieved
+G06,Equity risk premium,%,0.05,0.045,0.0425,E01,Implied US ERP typically 4-5%; bear adds stress premium
+G07,Levered equity beta (5y),x,1.2,1.2,1.2,E01,"Prior quote 1.26 (finviz, dated); assumed 1.2; not re-verified"
+G08,Debt beta,x,0.25,0.25,0.25,E01,BBB+/Baa2 issuer convention
+G09,Credit spread for marking legacy notes to market,%,0.0175,0.013,0.0105,E01,BBB+ REIT spreads; ARE outlook Negative (S&P)
+G10,"Debt in equity bridge: 1 = market value, 0 = face",flag,0,1,1,E01,Bear refuses to credit below-market coupons
+G11,Terminal nominal growth (perpetuity),%,0.02,0.025,0.0275,E01,Escalators ~3% less roll-down/obsolescence; must be below ku
+G12,Exit cap rate (cross-check only),%,0.075,0.0675,0.0625,E01,Lab cap rates widened; distressed trades higher
+G13,Scenario premium added to CAPM unlevered cost,%,0.005,0,-0.0025,E01,Bear: illiquidity / obsolescence risk for lab
+L01,Executed-not-occupied leases (SNO),000 RSF,1400,1400,1400,S01 p.1,"1.4M RSF, 4.0% of operating RSF"
+L02,SNO annual rental revenue,$mm,65,69,69,S01 p.1,Bear assumes ~6% fall-out/delays
+L03,SNO free-rent lag (cash starts after),qtrs,4,3,2,S28 / E01,TTM free rent 1.5 mo per year of term
+L04,Speculative leasing of other vacancy signed per qtr,000 RSF,150,225,325,S01 p.17 / E01,Prev-vacant leasing 149-393k/qtr (3Q25-2Q26); key-expiry re-leasing modelled separately
+L05,Speculative lease starting cash ARR,$/RSF,36,40,44,S01 p.22,2Q26 new rates $33.55 (29% adv-tech); 1H26 $41.49
+L06,Lag signing to commencement,qtrs,3,2,2,S01 p.22 fn3 / E01,TI build-out; mgmt cites 9-12m funding-to-leasing lag
+L07,Free rent on new/re-leased space,qtrs,5,4,3,S01 p.22 fn1,1.5 mo/yr x ~10y term = ~15 months
+L08,TI/LC on lease-up and key re-leasing,$/RSF,110,90,75,S01 p.22 / E01,Lab second-gen; adv-tech lower
+L09,Retention of non-key expirations (no downtime),%,0.55,0.65,0.75,S01 p.23 / E01,2026 non-key: 38% already leased + 9% negotiating
+L10,Cash rent change on renewals,%,-0.15,-0.08,-0.02,S01 p.4-5,2026 guidance -15% to -7% cash; 2Q26 -4.3%
+L11,TI/LC on renewals,$/RSF,35,28,22,S01 p.22 fn3,2Q26 ex-outlier $28.60
+L12,2026 key expirations with downtime,000 RSF,451.45,451.45,451.45,S01 p.6,Wtd expiry Aug-2026
+L13,2026 key expirations ARR,$mm,18.1,18.1,18.1,S01 p.6,
+L14,2026 key: share re-leased in horizon,%,0.35,0.55,0.7,S01 p.23,57% leased/negotiating
+L15,2026 key: downtime,qtrs,8,5,4,S01 p.6,Mgmt 12-24 months
+L16,2026 key: re-lease cash rent vs expiring,%,0.8,0.9,1,E01,Expiring $40.10/RSF
+L17,2027 key expirations with downtime,000 RSF,1377.96,1377.96,1377.96,S01 p.6/23,"Wtd expiry Mar-2027; incl BMS 317k, AZ Waltham 233k"
+L18,2027 key expirations ARR,$mm,100.5,100.5,100.5,S01 p.6,$72.92/RSF - high-rent space
+L19,2027 key: share re-leased in horizon,%,0.3,0.45,0.6,S01 p.23,Only early discussions (67%) / marketing (33%)
+L20,2027 key: downtime,qtrs,8,6,4,S01 p.6,Mgmt 12-24 months
+L21,2027 key: re-lease cash rent vs expiring,%,0.65,0.8,0.92,S01 p.22 / E01,Market rents below $72.92 expiring
+L22,"2028 known vacate (Novartis, 100 Tech Sq)",000 RSF,255.441,255.441,255.441,S01 p.24 fn6,Expires Mar-2028; not renewing
+L23,2028 known vacate ARR,$mm,21,21,21,S01 p.24,
+L24,2028 vacate: share re-leased in horizon,%,0.25,0.4,0.6,E01,Cambridge core but 75% occupied campus
+L25,2028 vacate: downtime,qtrs,8,6,4,E01,
+L26,2028 vacate: re-lease rent vs expiring,%,0.7,0.85,0.95,E01,Expiring ~$82/RSF
+L27,Annual escalator on in-place rent,%,0.0275,0.03,0.0325,S01 p.20,97% of leases have escalators
+L28,Credit loss / tenant wind-down (% of ARR p.a.),%,0.025,0.015,0.0075,S01 p.5 fn2,2026 guide $25-30m (~1.5% ARR); Eikon top-6 tenant had $512m cash
+L29,Unrecovered carrying cost of vacant space,$/RSF/yr,14,12,10,S01 p.9 / E01,Rental ops less recoveries ~$203m/yr; split vacancy vs fixed
+L30,Other income per quarter (dev fees ceasing),$mm,10,12,14,S01 p.6,1H26 dev fees $5.6m; most cease by YE26
+L31,"Legacy straight-line rent, 3Q26",$mm/qtr,10,11,12,S01 p.5,2026 SL guide $45-75m; 1H26 $18.8m
+L32,Legacy SL decline per quarter,$mm/qtr,1.5,1.5,1.5,E01,Free-rent burn-off on recent deliveries
+L33,Legacy SL floor,$mm/qtr,-2,-2,-2,E01,Ageing leases flip SL negative
+L34,"Below-market lease + deferred revenue amortisation, 3Q26",$mm/qtr,14,14,14,S01 p.17,2Q26 $15.9m
+L35,Amortisation decline per quarter,$mm/qtr,0.5,0.5,0.5,E01,
+L36,Amortisation floor,$mm/qtr,6,6,6,E01,
+L37,NCI share of consolidated rental NOI,%,0.149887352767084,0.149887352767084,0.149887352767084,S01 p.17 (calc),NCI FFO $65.3m / rental NOI 2Q26
+L38,ARE share of unconsolidated JV FFO,$mm/qtr,1.2,1.2,1.2,S01 p.9/11,Equity earnings 0.4 + D&A 0.8
+L39,Non-real-estate D&A,$mm/qtr,2.1,2.1,2.1,S01 p.9/11 (calc),Total D&A 304.4 less RE D&A 302.2
+L40,Allocation to unvested restricted stock,$mm/qtr,1.3,1.3,1.3,S01 p.11,
+L41,Stock compensation,$mm/qtr,10,10,10,S01 p.17,2Q25-2Q26 avg $10.4m
+L42,Loan fee + debt discount amortisation,$mm/qtr,4.8,4.8,4.8,S01 p.17,2Q26 $4.4m + $0.35m
+L43,Building improvements (non-rev-enhancing),$/occ RSF/yr,0.65,0.55,0.5,S01 p.17,2Q25-2Q26 avg $4.2m/qtr on ~31m RSF
+L44,2Q26 one-off termination payment removed from run-rate,$mm,10.5,10.5,10.5,S01 p.17 fn1,Assumed in 2Q26 rental revenue; Q2 rental revenue rose $11.8m q/q despite lower occupancy
+L45,2Q26 credit reserve added back (re-applied via L28),$mm,4.5,4.5,4.5,S01 p.17 fn1,Avoids double counting credit loss
+L48,"Additional 2H26 move-outs (month-to-month 291.7k RSF, wind-downs) per qtr",000 RSF,300,225,150,S01 p.22 fn1 / E01,Calibrates YE26 occupancy to mgmt guide 86.2-87.8% (S01 p.5)
+L46,Tenant recoveries per occupied RSF,$/RSF/yr,21.009112675661,21.009112675661,21.009112675661,S01 p.16 (calc),Presentation of revenue/opex only
+L47,Fixed unrecovered opex per operating RSF,$/RSF/yr,4.33972092364243,4.33972092364243,4.33972092364243,S01 (calc),Presentation of revenue/opex only
+D01,2H26 deliveries incremental NOI,$mm/yr,34,42,42,S01 p.2,Includes partial/speculative leasing
+D02,2H26 deliveries RSF,000 RSF,174.662,174.662,174.662,S01 p.2,
+D03,2H26 deliveries leased %,%,0.75,0.84,0.9,S01 p.2,84% leased/negotiating
+D04,2027-28 deliveries incremental NOI,$mm/yr,65,85,93,S01 p.2,Mgmt $93m incl. speculative leasing; 68% leased
+D05,2027-28 deliveries RSF,000 RSF,1258.004,1258.004,1258.004,S01 p.2,
+D06,2027-28 deliveries occupied at delivery,%,0.6,0.68,0.75,S01 p.2,68% leased/negotiating
+D07,Free-rent lag on deliveries,qtrs,3,2,2,E01,
+D08,Free-rent burn-off on recent deliveries (cash),$mm/yr,30,40,40,S01 p.2,"+$40m cash NOI, ~5 months remaining"
+D09,Remaining cost - committed pipeline (from 7/1/26),$mm,850,650,550,E01,Not disclosed in retrieved pages; bounded vs 2027 construction guide
+D11,Five projects under evaluation - capex 2027,$mm,0,175,300,S01 p.6 / E01,Bear pause; base 50% pivot to adv-tech; bull continue lab
+D12,Five projects - capex 2028,$mm,0,175,400,E01,
+D13,Five projects - capex 2029,$mm,0,0,200,E01,Lab deliveries earliest 2028
+D14,Five projects NOI 2029,$mm,0,20,0,E01,
+D15,Five projects NOI 2030,$mm,0,40,42.5,E01,
+D16,Five projects NOI 2031+,$mm,0,40,85,E01,Adv-tech pivot earns lower rents/yields (S01 p.6)
+D17,Five projects estimated sunk cost,$mm,1200,1200,1200,E01,Not disclosed in retrieved pages
+D18,Paused share of five projects,%,1,0.5,0,E01,
+D19,Residual value of paused projects (% of sunk),%,0.25,0.3,0.35,E01,Land-like value of shells; recent land sold at impairments
+D20,Avg capitalised basis 3Q26,$bn,5.5,5.8,6,S01 p.6/16,1H26 avg $6.94bn
+D21,Avg capitalised basis 4Q26,$bn,3.4,4.15,4.9,S01 p.6,Guide $3.4-4.9bn
+D22,Avg capitalised basis 2027,$bn,2.4,3.2,3.9,E01,
+D23,Avg capitalised basis 2028,$bn,1.8,2.5,3.2,E01,
+D24,Avg capitalised basis 2029+,$bn,1.5,2,2.6,E01,
+D25,Reference capitalised basis 2Q26,$bn,7.026,7.026,7.026,S01 p.16,
+D26,Capitalised opex+payroll rate on basis,%,0.03,0.03,0.03,S01 p.6,~2% opex + ~1% payroll
+D27,Share of basis decline expensed (pauses/land),%,0.7,0.6,0.5,E01,Remainder is delivered space (costs recovered)
+D28,Expensed carry run-off per year after 2028,%,0.15,0.25,0.35,E01,Paused assets sold/resumed
+D29,Other rev-enhancing / pre-construction capex 2H26,$mm/qtr,120,100,90,E01,Residual of 2026 construction guide
+D30,Other rev-enhancing capex 2027,$mm/qtr,140,115,100,S01 p.4 fn4-5 / E01,2027 construction guide $1.15-1.65bn
+D31,Other rev-enhancing capex 2028,$mm/qtr,110,90,80,E01,
+D32,Other rev-enhancing capex 2029+,$mm/yr,250,275,300,E01,Explicit years only; terminal uses W21
+D33,New development investment 2029-2032,$mm/yr,0,200,400,E01,
+D34,New development stabilised yield,%,0.06,0.0675,0.0725,E01,Must exceed ku to create value
+X01,Pending sales (deposits/LOI/PSA),$mm,1158.626,1158.626,1158.626,S01 p.7,Our share
+X02,NOI of pending sale assets,$mm/yr,30,30,30,S01 p.25 / E01,Held-for-sale ARR $38.6m less carry; land-heavy
+X03,Land share of pending proceeds,%,0.4,0.4,0.4,S01 p.11 fn1 / E01,"Sorrento Mesa land, Canada, Sorrento Valley, Cambridge office"
+X04,Fabian Way sale (closed 7/14/26),$mm,163,163,163,S01 p.7,
+X05,Fabian Way NOI,$mm/yr,6.2,6.2,6.2,S01 p.7 fn1,
+X06,Fabian land share,%,0.6,0.6,0.6,E01,250k SF dev site + 228k RSF bldg
+X07,In-process non-hybrid capital (assumed land),$mm,100,100,100,S01 p.7 / E01,$1.10bn in process assumed = $1.0bn hybrid + $0.1bn
+X08,Close share of in-process other,%,0.5,1,1,E01,
+X09,Alternatives under evaluation (partial interests),$mm,471.024,471.024,471.024,S01 p.7,
+X10,Share of evaluated alternatives executed,%,0.5,0.7,1,E01,
+X11,Partial-interest sale cap rate (cash NOI yield),%,0.0675,0.0625,0.0575,E01,No 2026 cap rates disclosed in retrieved pages
+X12,2027 capital recycling programme,$mm,1400,1100,800,S01 p.6 item 5 / E01,Mgmt flags further sources beyond 2026
+X13,Partial-interest share of 2027-28 programme,%,0.6,0.6,0.6,S01 p.xv,2026 mix: partial interests 50-70%
+X14,2027-28 partial-interest cap rate,%,0.0725,0.065,0.06,E01,
+X15,Land share of 2027-28 programme,%,0.4,0.4,0.4,E01,
+X16,2028 capital recycling programme,$mm,800,400,0,E01,
+X17,Transaction costs,%,0.015,0.015,0.015,E01,
+X18,Vacant assets sold/reclassified (denominator effect),000 RSF,200,350,350,S01 p.5 fn1,Guide assumes ~1pt occupancy benefit from vacant sales
+X19,Land / future development book value 6/30/26,$mm,2889.62583,2889.62583,2889.62583,S01 p.xvi,~7% of gross assets $41.28bn
+X20,Land market value / book,%,0.4,0.55,0.7,S01 p.11 fn1 / S27,2Q26 land impairments; sales to residential
+X21,Non-real-estate investments (book) 6/30/26,$mm,1685.695,1685.695,1685.695,S01 p.10,
+X22,Haircut to non-RE investments,%,0.35,0.2,0.1,E01,Illiquid private venture stakes; 2Q26 impairments
+B01,"SOFR (average, forward)",%,0.0425,0.04,0.0375,E01,Not retrieved; 2y UST 4.85% (S12)
+B02,Revolver/CP margin incl. facility fee,%,0.00875,0.00875,0.00875,S09 / E01,SOFR+0.725% + ~0.15% fee
+B03,New senior notes yield,%,0.0675,0.0625,0.0585,S01 p.16 / E01,Feb-26 5.25% 2036 issue; UST up ~60bp since
+B04,Hybrid coupon,%,0.0725,0.0725,0.0725,S06,
+B05,Hybrid issuance costs,%,0.0125,0.0125,0.0125,E01,
+B06,Minimum cash balance,$mm,300,300,300,E01,
+B07,Revolver term-out trigger,$mm,2500,2500,2500,E01,
+B08,Revolver balance after term-out,$mm,1000,1000,1000,E01,
+B09,TRS / other income taxes,$mm/yr,6,5,4,E01,REIT; small taxable subsidiaries
+B10,Hybrid stub-period fraction in 3Q26,x,0.435,0.435,0.435,S07,Issued 8/21/26 (40 of 92 days)
+V01,Dividend per share 3Q26-1Q27 (declared),$/qtr,0.72,0.72,0.72,S01 p.3,
+V02,Dividend per share 2Q27-4Q27,$/qtr,0.5,0.72,0.72,E01,Bear: second cut if AFFO coverage <1.1x and leverage >7x
+V03,Dividend per share 2028,$/qtr,0.5,0.72,0.74,E01,
+V04,Dividend per share 2029+ (annual),$/yr,2,2.88,3,E01,
+W01,Stabilised occupancy (long run),%,0.85,0.92,0.945,E01,ARE 2015-24 avg ~94-95%; market vacancy ~28-31% (S13-S16)
+W02,Convergence speed to stabilised occupancy (share of gap/yr),x,0.15,0.35,0.45,E01,
+W03,Same-store rent growth 2029,%,0,0.01,0.02,E01,Escalators less roll-down on ~9%/yr expirations
+W04,Same-store rent growth 2030,%,0.005,0.0175,0.0275,E01,
+W05,Same-store rent growth 2031,%,0.01,0.0225,0.03,E01,
+W06,Same-store rent growth 2032,%,0.015,0.025,0.03,E01,
+W07,Same-store rent growth 2033,%,0.02,0.025,0.03,E01,
+W08,Recurring capex 2029+ ($/occupied RSF/yr),$/RSF,6,5,4.5,S01 p.17 / E01,Normalised for lab re-leasing
+W09,G&A per quarter 2H26,$mm,37.5,36.5,36,S01 p.5,2026 guide $134-154m; 1H26 $71.5m
+W10,G&A 2027,$mm/yr,156,150,146,E01,Half of 2025 savings temporary (S01 p.3)
+W11,G&A growth after 2027,%,0.03,0.03,0.03,E01,
+W12,Realized venture gains per quarter 2H26 (FFO only),$mm,10,15,20,S01 p.5,Guide $60-90m; excluded from AFFO and FCF
+W13,Realized venture gains 2027+ (FFO only),$mm/yr,30,50,70,E01,
+W14,Scenario shift to NAV cap rates,%,0.0075,0,-0.005,E01,
+W15,Value of vacant operating space,$/RSF,100,200,300,E01,Shell value net of TI/downtime
+W16,Development risk premium on cap rate,%,0.01,0.01,0.01,E01,
+W17,12-month forward P/FFO applied to 2028E,x,7,8.5,10,S23-S26 / E01,"DOC ~11.8x, BXP ~10.3x 2026; ARE ~7.4x"
+W18,SNO haircut in NAV NOI (free rent/fall-out),%,0.1,0.1,0.1,E01,
+W19,Real estate D&A base (2Q26),$mm/qtr,302.238,302.238,302.238,S01 p.11,
+W21,Terminal-year (2034) rev-enhancing/growth capex beyond recurring,$mm/yr,125,100,75,E01,No new development in terminal year (no capitalised basis/carry); escalator-led growth needs little capex; recurring capex W08 kept
+W20,NCI share of RE D&A,%,0.10428205586326,0.10428205586326,0.10428205586326,S01 p.11 (calc),

@@ -1,0 +1,45 @@
+id,document,url,published,period,use
+S01,ARE 2Q26 Earnings Press Release & Supplemental Information,https://www.are.com/fs/2026q2.pdf,2026-08-03,Quarter ended 6/30/26,"Primary source; pages cited in model (pp.1-12 release, 16-31 supplemental)"
+S02,"ARE 2Q26 release (EX-99.1 to 8-K, SEC)",https://www.sec.gov/Archives/edgar/data/1035443/000103544326000067/are-20260803.htm,2026-08-03,2Q26,SEC filing wrapper for S01
+S03,ARE 2Q26 release mirror incl. full statements (StockTitan),https://www.stocktitan.net/news/ARE/alexandria-real-estate-equities-inc-reports-2q26-and-1h26-net-loss-3wzswmfwxv4h.html,2026-08-03,2Q26,Secondary copy of S01 used to cross-check tables
+S04,ARE 4Q25/FY2025 earnings release,https://s2.q4cdn.com/884574073/files/doc_news/2026/01/4Q25-Supp-Press-Release.pdf,2026-01-26,FY2025 / FY2024,"FY FFO/sh $9.01 (2025), $9.47 (2024); occupancy YE25 90.9%"
+S05,FY2025 revenue/occupancy summary (AlphaStreet),https://old-vers-news.alphastreet.com/?p=245982,2026-01-26,FY2025,Revenue $3.03bn 2025 vs $3.12bn 2024; YE24 occupancy 95.0%
+S06,Hybrid notes pricing - 8-K Ex.99.1,https://www.sec.gov/Archives/edgar/data/0001035443/000110465926097337/tm2622485d5_ex99-1.htm,2026-08-12,Event,$1.0bn 7.250% Series A junior subordinated notes due 2057
+S07,Hybrid notes closing - 8-K,https://www.sec.gov/Archives/edgar/data/0001035443/000110465926099706/tm2623699d1_8k.htm,2026-08-21,Event,Closed 8/21/26; semi-annual Feb/Aug; deferral right; reset floor 7.25%
+S08,Hybrid reset terms (StreetInsider),https://www.streetinsider.com/Equity+Offerings/Alexandria+Real+Estate+prices+$1B+junior+subordinated+notes+due+2057/26914644.html,2026-08-12,Event,Fixed to 2/15/2032 then 5y UST + 2.889%
+S09,"Credit facility amendment - 8-K (via StockTitan, links SEC)",https://www.stocktitan.net/sec-filings/ARE/8-k-alexandria-real-estate-equities-inc-reports-material-event-775ea7578e8b.html,2026-09-24,Event,"$5.0bn revolver to 1/22/2032, SOFR+0.725%, hybrid-debt definitions modified"
+S10,ARE share price close 9/30/26 (Seeking Alpha quote),https://seekingalpha.com/symbol/ARE,2026-09-30,Close 4:00pm ET 9/30/26,$47.46; ex-dividend date for 3Q26 $0.72 was 9/30/26
+S11,Ex-dividend date 9/30/26 (Ad-hoc News citing Yahoo Finance),https://www.ad-hoc-news.de/boerse/news/corporate-news/alexandria-real-estate-stock-holds-firm-as-dividend-and-q2-figures-shape/70116147,2026-09-16,Event,Buyer on 10/1/26 does not receive 3Q26 dividend
+S12,10-yr UST close 5.11% on 9/23/26 (US Treasury via statisticsoftheworld),https://statisticsoftheworld.com/news/2026-09-23,2026-09-23,Daily,"Exact 9/30/26 close not retrieved; 5.10% used, range 4.9-5.25%"
+S13,CBRE Boston Metro Life Science Figures Q2 2026,https://www.cbre.com/insights/figures/boston-metro-life-science-figures-q2-2026,2026-07-10,Q2 2026,"Availability 32.8%, vacancy 28.7%, net absorption +4,141 SF"
+S14,CBRE Bay Area Life Sciences Figures Q2 2026,https://www.cbre.com/insights/figures/bay-area-life-sciences-figures-q2-2026,2026-07,Q2 2026,"Vacancy 31.1%, net absorption -679,000 SF, asking $5.46/SF/mo NNN"
+S15,Cushman & Wakefield San Diego Life Sciences Q2 2026,https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/san-diego-marketbeats,2026-07,Q2 2026,Vacancy 26.9% (cycle high)
+S16,Savills San Diego Q2 2026 Life Sciences,https://www.savills.us/research_articles/256536/392654-0,2026-07,Q2 2026,Vacancy 28.1%; available 9.4 msf
+S17,JLL Greater Boston Q2 2026 (Bisnow),https://www.bisnow.com/news/boston/life-sciences/jll-finds-remarkable-change-greater-bostons-lab-demand-135380,2026-07,Q2 2026,Vacancy 33.7% (JLL definition); 2.4 msf leased 1H26; ~1 msf LOIs
+S18,Colliers Greater Boston Life Sciences 2026 Q1,https://www.colliers.com/en/research/boston/greater-boston-life-sciences-report-2026q1,2026-05,Q1 2026,16.2 msf direct + 4.0 msf sublease; 34.7% availability
+S19,J.P. Morgan Biopharma & Medtech deal report Q2 2026,https://www.jpmorgan.com/insights/markets-and-economy/outlook/biopharma-medtech-deal-reports,2026-07,1H 2026,Biopharma VC $16.3bn / 235 rounds 1H26; 13 IPOs $5.0bn
+S20,BioPharma Dive biotech VC 1H 2026,https://www.biopharmadive.com/news/biotech-venture-capital-funding-2026-first-half/824881/,2026-07,1H 2026,~2/3 of rounds to clinical-stage; megarounds dominate; early-stage gap
+S21,TD Cowen biotech funding Q2 2026 (SynBioBeta),https://www.synbiobeta.com/read/quarterly-biotech-funding-continues-upward-in-q2-of-2026-trend-with-4th-straight-quarter-of-growth,2026-07,Q2 2026,$34.3bn raised Q2; 4th straight quarter of growth; seed/Series A weak
+S22,MassBio 2026 industry report (BioPharma Dive),https://www.biopharmadive.com/news/massbio-industry-biotech-vc-ipo-funding-licensing/828621/,2026-08,1H 2026,MA VC ~$3.5bn 1H26 (+25% y/y)
+S23,Healthpeak 2Q26 results (SEC Ex.99.1),https://www.sec.gov/Archives/edgar/data/0000765880/000162828026052608/ex99106302026.htm,2026-08-04,2Q26,FFO as adj guide $1.73-1.77; lab occupancy 78.5%; ND/EBITDA 4.7x
+S24,Healthpeak share price (Tickertape),https://www.tickertape.in/us-stocks/healthpeak-properties-inc-DOC-share-price,2026-09-22,Intraday 9/22/26,$20.64 - not same date as ARE price
+S25,BXP 2Q26 results (Business Wire),https://www.businesswire.com/news/home/20260728673810/en/,2026-07-28,2Q26,FY26 FFO guide $6.99-7.05
+S26,BXP price/target (StockAnalysis),https://stockanalysis.com/stocks/BXP/,2026-09,Recent,Target $76.35 = +5.85% implies ~$72.13 price (derived)
+S27,ARE 2Q26 call highlights (MarketBeat),https://www.marketbeat.com/instant-alerts/alexandria-real-estate-equities-q2-earnings-call-highlights-2026-08-04/,2026-08-04,2Q26 call,"$222.5m impairments, 85-90% land/conversion; lease starts 2Q27"
+S28,ARE 2Q26 call transcript (Investing.com),https://www.investing.com/news/transcripts/earnings-call-transcript-alexandria-real-estate-equities-posts-q2-2026-eps-miss-93CH-4835674,2026-08-04,2Q26 call,Funding-to-leasing lag 9-12 months per mgmt; free rent 1.5 mo/yr TTM
+S29,Analyst target moves (Ad-hoc News citing MarketBeat),https://www.ad-hoc-news.de/boerse/news/corporate-news/alexandria-real-estate-stock-faces-cautious-analyst-targets-after-credit/70199226,2026-09-29,Sept 2026,BMO PT $48; Jefferies $46; JPM Underweight $56; consensus ~$52.9 'Reduce'
+S30,Capitalized-interest-adjusted multiple view (Seeking Alpha),https://seekingalpha.com/article/4948507-alexandria-real-estate-it-bounced-off-support-and-is-now-at-resistance,2026-09-22,Opinion,Third-party view: 10.8x/10.9x 2026/27 FFO after cap-interest adjustment
+S31,Damodaran - cash flow / discount rate consistency,https://pages.stern.nyu.edu/adamodar/pdfiles/eqnotes/packet1bpg2.pdf,n/a,Method,Methodology reference only
+S32,Nareit policy on capex / cash-flow adjustments,https://www.reit.com/sites/default/files/media/Portals/0/Files/Nareit/htdocs/policy/accounting/NationalPolicy_(042601).pdf,2001,Method,Methodology reference only (dated)
+E01,Analyst estimate (no source),,,,Bounded estimate; see Assumptions confidence & range
+S33,"ARE Form 10-Q, quarter ended 30 June 2026",https://www.sec.gov/Archives/edgar/data/1035443/000103544326000066/are-20260630.htm,2026-08-03,2Q26,"Senior note tranches, fair value of debt, accrued construction and liabilities"
+S34,"FRED DGS10, 10-year Treasury constant maturity",https://fred.stlouisfed.org/series/DGS10,n/a,30 Sep and 16 Dec 2026,Risk-free rate
+S35,FRED Y006RC1A027NBEA (US research and development investment),https://fred.stlouisfed.org/series/Y006RC1A027NBEA,n/a,2006-2025,Funding research
+S36,"Jay R. Ritter, IPO Statistics, Table 4g",https://site.warrington.ufl.edu/ritter/files/IPO-Statistics.pdf,2026,2004-2025,Life science IPO counts
+S37,"ARE Forms 10-K, fiscal 2008-2025 (SEC EDGAR)",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035443&type=10-K,n/a,2008-2025,Year-end occupancy and same-property NOI
+S38,Kilroy Realty investor relations,https://investors.kilroyrealty.com/,2026-07,2Q26,FY26 FFO guidance
+U01,"ARE Form 8-K, 3Q26 results (after valuation date)",https://www.sec.gov/Archives/edgar/data/1035443/000103544326000077/are-20261026.htm,2026-10-26,3Q26,Subsequent update only
+U02,"ARE Form 10-Q, 3Q26 (after valuation date)",https://www.sec.gov/Archives/edgar/data/1035443/000103544326000076/are-20260930.htm,2026-10-26,3Q26,Debt fair value used as an out-of-sample check
+U03,"ARE Form 8-K, Investor Day and 2027 guidance",https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/are-20261202.htm,2026-12-02,2027 guidance,Subsequent update only
+U04,"ARE Form 8-K, officer resignation and buyback authorisation",https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/tm2631124d1_8k.htm,2026-12-07,Event,Subsequent update only
+U05,ARE declares 4Q26 dividend (PR Newswire via Morningstar),https://www.morningstar.com/news/pr-newswire/20261207ny12938/alexandria-real-estate-equities-inc-declares-cash-dividend-of-072-per-common-share-for-4q26,2026-12-07,4Q26,Subsequent update only

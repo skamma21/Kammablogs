@@ -1,0 +1,5 @@
+ticker,company,focus,price_usd,price_date,ffo_2026_mid,source,p_ffo
+ARE,Alexandria Real Estate Equities,Life science,47.46,2026-09-30,6.4,ARE 2Q26 guidance; price S10,7.415625
+DOC,Healthpeak Properties,Healthcare and lab,19.97,2026-09-30,1.75,Healthpeak 2Q26 guidance (S23); 30 September 2026 close,11.411429
+BXP,BXP,Office and lab,61.11,2026-09-30,7.02,BXP 2Q26 guidance (S25); 30 September 2026 close,8.705128
+KRC,Kilroy Realty,Office and lab,33.27,2026-09-30,3.56,Kilroy 2Q26 guidance; 30 September 2026 close,9.345506

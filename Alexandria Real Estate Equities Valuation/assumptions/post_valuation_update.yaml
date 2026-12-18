@@ -1,0 +1,28 @@
+# Information released after the 1 October 2026 valuation date: 3Q26 results
+# (26 October 2026), 2027 guidance (2 December 2026) and 16 December 2026 market data.
+# Reported separately; it does not restate the original view. The forecast still starts
+# from the 30 June 2026 balance sheet.
+options:
+  fair_value_630: 9805.510
+  ust_630: 0.0444
+  capitalisation_rate_2027: 0.049   # implied by guided capitalised interest ($215mm on $4.4bn)
+  # Calibration, not a forecast: the debt schedule alone gives about $105mm less gross
+  # interest than guidance implies ($405mm expensed plus $215mm capitalised).
+  interest_calibration: 104.0
+assumptions:
+  G01: 38.45                                    # close, 16 December 2026
+  G05: 0.0490                                   # 10-year Treasury, 16 December 2026
+  W10: {bear: 160, base: 150, bull: 140}        # 2027 G&A guidance $140-160mm
+  W13: {bear: 55, base: 70, bull: 85}           # 2027 realised gains $55-85mm
+  D22: {bear: 3.9, base: 4.4, bull: 4.9}        # 2027 average capitalised basis $3.9-4.9bn
+  D23: {bear: 3.0, base: 3.5, bull: 4.0}
+  D30: {bear: 230, base: 200, bull: 180}        # 2027 construction guidance $1.425-1.925bn
+  X09: 0.0                                      # $1.5bn partial-interest sale withdrawn
+  X12: {bear: 2450, base: 3300, bull: 4150}     # 2027 dispositions and JV guidance
+  L04: {bear: 125, base: 175, bull: 275}        # YE27 operating occupancy guidance 84-86%
+  L09: {bear: 0.55, base: 0.62, bull: 0.72}     # 2028 retention guidance 60-70%
+  L10: {bear: -0.17, base: -0.10, bull: -0.04}  # 2027 cash rental rate change -10% to -2%
+  X14: {bear: 0.095, base: 0.085, bull: 0.075}  # yield on 2027 recycling; non-core sales guided 8.5-9.5%
+  X15: 0.25                                     # land share of 2027 programme; remainder gives up income
+  L30: {bear: 8, base: 9, bull: 11}             # lower development and management fee income
+  L28: {bear: 0.03, base: 0.02, bull: 0.01}     # same-property NOI guidance -6.5% to -4.5%

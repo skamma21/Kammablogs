@@ -1,0 +1,10 @@
+market,annual_rental_revenue_mm,occupancy,base_cap_rate,note
+Greater Boston,699.694,0.83,0.0675,Core Cambridge trades scarce; vacancy ~29-34%
+San Diego,338.631,0.899,0.0675,Strong ARE occupancy; market vacancy 27-28%
+SF Bay Area,307.239,0.831,0.07,Negative absorption
+Seattle,111.216,0.877,0.0725,
+Maryland,151.419,0.915,0.0725,
+Research Triangle,88.834,0.939,0.075,Lower rent / adv-tech heavy
+New York City,65.192,0.955,0.065,
+Texas,39.944,0.853,0.08,
+Non-cluster/other,5.679,0.541,0.085,

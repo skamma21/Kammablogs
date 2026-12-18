@@ -1,0 +1,44 @@
+# Corrections identified in the audit of the original workbook. Every item uses
+# information published on or before the 1 October 2026 information cutoff.
+parameters:
+  ust_630: 0.0444              # 10-year Treasury, 30 June 2026 (FRED DGS10)
+  fair_value_630: 9805.510     # Fair value of senior notes, 30 June 2026 10-Q ($mm)
+  accrued_construction: 270.622
+  net_working_liabilities: 821.2
+  noncore_share: 0.20
+  noncore_cap_rate: 0.090
+  gna_capitalised_share: 1.0
+
+adjustments:
+  - key: risk_free
+    title: "Risk-free rate at the valuation-date close"
+    finding: "5.10% was a 23 September print. The 10-year Treasury closed at 5.29% on 30 September."
+    assumptions: {G05: 0.0529}
+  - key: debt_schedule
+    title: "Actual senior-note maturity schedule"
+    finding: >-
+      Five estimated buckets implied a weighted maturity near 14 years and a market value
+      about $2.1bn below face. The 10-Q lists 20 tranches (10.9 years) and a disclosed
+      fair value about $1.1bn below face.
+    options: {debt_method: tranches}
+  - key: terminal_timing
+    title: "Consistent mid-year discounting of the terminal value"
+    finding: "Explicit cash flows used mid-year timing while the terminal value assumed year-end flows."
+    options: {tv_mid_year: true}
+  - key: other_claims
+    title: "Accrued construction and net working liabilities"
+    finding: >-
+      $2.5bn of payables and other liabilities was absent from both bridges. Accrued
+      construction is deducted in the DCF; payables, accruals and similar cash claims in NAV.
+    options: {claims: true}
+  - key: nav_gna
+    title: "Capitalised corporate overhead in NAV"
+    finding: "Property NOI was capitalised without deducting roughly $150mm of annual G&A."
+    options: {nav_gna: true}
+  - key: nav_noncore
+    title: "Cap rate on non-Megacampus income"
+    finding: >-
+      A single 6.9% market cap rate was applied to all income, while the company guided
+      8.5%-9.5% on 2026 non-core sales. The 20% of rent outside Megacampus is now
+      capitalised at 9.0%.
+    options: {nav_noncore: true}

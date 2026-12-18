@@ -1,0 +1,27 @@
+key,description,3Q26E,4Q26E,1Q27E,2Q27E,3Q27E,4Q27E,1Q28E,2Q28E,3Q28E,4Q28E,source
+sno,SNO lease commencements (share of 1.4M RSF),0.15,0.49,0.21,0.15,0,0,0,0,0,0,"S01 p.1: 64% by YE26, wtd Nov-26; 3000 Minuteman 2Q27"
+dev_a,2H26 deliveries (share),0,1,0,0,0,0,0,0,0,0,S01 p.2
+dev_b,2027-28 deliveries (share),0,0,0,0,0.4,0,0.3,0,0.3,0,E01
+burn,Free-rent burn-off on recent deliveries (share),0,0.5,0.5,0,0,0,0,0,0,0,S01 p.2: ~5 months remaining
+key26,2026 key expirations (share),1,0,0,0,0,0,0,0,0,0,S01 p.6: Aug-26
+key27,2027 key expirations (share),0,0,1,0,0,0,0,0,0,0,S01 p.6: Mar-27
+key28,2028 Novartis vacate (share),0,0,0,0,0,0,1,0,0,0,S01 p.24: Mar-28
+nk_rsf,Non-key expirations (000 RSF),253.926,253.926,390.064,390.064,390.064,390.064,846.636,846.636,846.636,846.636,"S01 p.23: 2026 507.9k; 2027 1,560.3k; 2028 3,642.0k less Novartis 255.4k"
+nk_rate,Non-key expiring ARR ($/RSF),49.34,49.34,49.26,49.26,49.26,49.26,50.48,50.48,50.48,50.48,S01 p.23
+commit,Committed pipeline capex (share of remaining),0.2,0.2,0.1125,0.1125,0.1125,0.1125,0.0375,0.0375,0.0375,0.0375,E01
+fabian,Fabian Way sale,1,0,0,0,0,0,0,0,0,0,S01 p.7: closed 7/14/26
+vacsold,Vacant assets sold/reclassified,0,1,0,0,0,0,0,0,0,0,S01 p.5 fn1
+prog27,2027 recycling programme,0,0,0,0.333333333333333,0.333333333333333,0.333333333333333,0,0,0,0,E01
+prog28,2028 recycling programme,0,0,0,0,0,0,0.25,0.25,0.25,0.25,E01
+hyb,Hybrid notes issuance,1,0,0,0,0,0,0,0,0,0,S07: 8/21/26
+b1mat,3.95% notes due Jan-2027 maturity,0,0,1,0,0,0,0,0,0,0,E01 (tranche estimate)
+b2mat,3.95% notes due Jan-2028 maturity,0,0,0,0,0,0,1,0,0,0,E01 (tranche estimate)
+hfs|Bear,Pending sales closing - Bear,0.25,0.35,0,0.25,0,0,0,0,0,0,15% never closes
+hfs|Base,Pending sales closing - Base,0.35,0.5,0.15,0,0,0,0,0,0,0,Mgmt wtd Sep-26; skeptical slip
+hfs|Bull,Pending sales closing - Bull,0.5,0.5,0,0,0,0,0,0,0,0,
+part|Bear,Partial-interest sale closing - Bear,0,0,0,1,0,0,0,0,0,0,Slips to 2Q27
+part|Base,Partial-interest sale closing - Base,0,1,0,0,0,0,0,0,0,0,
+part|Bull,Partial-interest sale closing - Bull,0,1,0,0,0,0,0,0,0,0,
+inproc|Bear,In-process other closing - Bear,0,0,1,0,0,0,0,0,0,0,
+inproc|Base,In-process other closing - Base,0,1,0,0,0,0,0,0,0,0,
+inproc|Bull,In-process other closing - Bull,0,1,0,0,0,0,0,0,0,0,

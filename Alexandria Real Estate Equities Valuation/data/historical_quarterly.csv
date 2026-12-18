@@ -1,0 +1,93 @@
+row,line_item,2Q25,3Q25,4Q25,1Q26,2Q26
+5,Income from rentals,737.279,735.849,728.872,653.013,643.21
+6,Other income,24.761,16.095,25.542,18.009,19.574
+7,Total revenues,762.04,751.944,754.414,671.022,662.784
+8,Rental operations,224.433,239.234,232.543,224.142,207.336
+9,General and administrative,29.128,29.224,28.02,34.685,36.861
+10,Interest (net of capitalized),55.296,54.852,65.674,64.584,64.342
+11,Depreciation and amortization,346.123,340.23,322.063,305.441,304.384
+12,Impairment of real estate,129.606,323.87,1717.188,5.499,222.47
+13,Equity in earnings of unconsolidated JVs,-9.021,0.201,-0.304,-0.147,0.413
+14,Investment income (losses),-30.622,28.161,-3.89,-4.582,133.227
+15,Gain (loss) on early extinguishment of debt,0,-0.107,0,366.435,0
+16,Gain on sales of real estate,0,9.366,619.914,0,0
+17,Net income (calc),-62.189,-197.845,-995.354,398.377,-38.969
+18,Net income (reported),-62.189,-197.845,-995.354,398.377,-38.969
+19,Net income attributable to NCI,-44.813,-34.909,-85.521,-36.724,-33.814
+20,Net income to unvested restricted stock,-2.609,-2.183,-0.965,-2.779,-0.908
+21,Net income to common (calc),-109.611,-234.937,-1081.84,358.874,-73.691
+22,Net income to common (reported),-109.611,-234.937,-1081.84,358.874,-73.691
+24,Depreciation & amortization of real estate assets,343.729,338.182,319.865,303.296,302.238
+25,Noncontrolling share of D&A (consolidated JVs),-36.047,-45.327,-39.942,-29.473,-31.518
+26,Our share of D&A from unconsolidated JVs,0.942,0.852,0.855,0.914,0.805
+27,Gain on sales of real estate,0,-9.824,-307.132,0,0
+28,Impairment of real estate - rental properties and land,131.09,323.87,1439.303,5.499,222.47
+29,Allocation to unvested restricted stock awards,-1.222,-1.648,-1.903,-2.181,-2.201
+30,Nareit FFO to common - diluted (calc),328.881,371.168,329.206,636.929,418.103
+31,Nareit FFO (reported),328.881,371.168,329.206,636.929,418.103
+32,Unrealized (gains) losses on non-RE investments,21.938,-18.515,-98.548,10.332,-131.933
+33,Significant realized losses on non-RE investments,0,0,103.329,0,0
+34,Impairment of non-RE investments,39.216,25.139,20.181,12.448,8.998
+35,Impairment of real estate (adjusted),7.189,0,12.619,0,0
+36,(Gain) loss on early extinguishment of debt,0,0.107,0,-366.435,0
+37,Acceleration of stock comp (exec resignation),0,0,2.455,0,0
+38,Change in provision for expected credit losses,0,0,-0.341,0,0
+39,Allocation to unvested restricted stock awards,-0.794,-0.074,-0.363,2.674,0.909
+40,"FFO to common - diluted, as adjusted (calc)",396.43,377.825,368.538,295.948,296.077
+41,FFO as adjusted (reported),396.43,377.825,368.538,295.948,296.077
+42,Diluted shares for FFO (mm),170.192,170.305,170.504,170.867,171.21
+43,FFO per share as adjusted (calc),2.32931042587196,2.21851971462963,2.16146248768357,1.73203719852283,1.72932071724782
+44,FFO per share as adjusted (reported),2.33,2.22,2.16,1.73,1.73
+46,Rental revenues,553.377,541.07,538.33,474.786,486.589
+47,Tenant recoveries,183.902,194.779,190.542,178.227,156.621
+48,Straight-line rent revenue,18.536,18.821,14.096,17.862,0.901
+49,Amortization of acquired below-market leases,10.196,6.456,5.889,5.615,8.381
+50,Amortization of deferred revenue (tenant-funded improvements),2.401,5.455,5.264,5.405,7.484
+51,Stock compensation expense,12.53,10.293,8.232,11.032,10.146
+52,Amortization of loan fees,4.615,4.505,4.481,4.428,4.417
+53,Amortization of debt discounts,0.335,0.325,0.327,0.32,0.352
+54,Building improvements (non-revenue-enhancing),4.622,3.948,4.372,3.357,4.6
+55,Tenant improvements & leasing commissions (non-rev-enhancing),23.971,16.707,26.494,22.811,28.042
+56,FFO attributable to noncontrolling interests,80.86,80.236,77.922,66.197,65.332
+57,Capitalized interest,82.423,86.091,81.845,69.973,73.717
+58,Average real estate basis capitalized,8107.18,8407.332,8046.984,6860.098,7026.243
+59,Weighted-average capitalization rate,0.0407,0.041,0.0407,0.0408,0.042
+60,Adjusted EBITDA - quarter annualized,2174.16,2130.008,2097.444,1778.012,1765.132
+61,"Net debt (face, less cash)",12844.726,13085.745,11921.114,12165.681,12404.801
+62,Net debt & preferred / Adj. EBITDA - QA (reported),5.9,6.1,5.7,6.8,7
+63,Fixed-charge coverage - QA (reported),4.1,3.9,3.7,3.4,3.3
+64,Occupancy of operating properties (excl. held for sale),0.908,0.906,0.909,0.877,0.869
+65,Operating RSF incl. held for sale (000),,,,,36033.216
+66,Held-for-sale RSF (000),,,,,1718.335
+67,Dividend declared per share,1.32,1.32,0.72,0.72,0.72
+68,Closing share price (period end),72.63,83.34,48.94,46.42,52.85
+69,Total leasing volume (000 RSF),769.815,1171.344,1220.944,647.356,1038.917
+70,Renewal/re-lease rental rate change - cash,0.061,0.061,-0.052,-0.158,-0.043
+72,Investments in real estate,32160.6,31743.917,28689.996,28830.116,29125.895
+73,Investments in unconsolidated JVs,40.234,39.601,30.677,30.52,28.91
+74,Cash and cash equivalents,520.545,579.474,549.062,418.72,470.449
+75,Restricted cash,7.403,4.705,4.693,4.665,4.69
+76,Tenant receivables,6.267,6.409,6.672,7.362,7.661
+77,Deferred rent,1232.719,1257.378,1179.403,1200.047,1209.722
+78,Deferred leasing costs,491.074,505.241,458.311,456.405,453.761
+79,Investments (non-real estate),1476.696,1537.638,1501.249,1536.419,1685.695
+80,Other assets,1688.091,1700.785,1661.772,1683.143,1645.443
+81,Total assets (calc),37623.629,37375.148,34081.835,34167.397,34632.226
+82,Total assets (reported),37623.629,37375.148,34081.835,34167.397,34632.226
+83,Secured notes payable,153.5,0,0,0,0
+84,Unsecured senior notes payable (carrying),12042.607,12044.999,12047.394,11166.009,10818.366
+85,Unsecured line of credit and commercial paper,1097.993,1548.542,353.161,1353.986,1994.508
+86,"Accounts payable, accrued expenses, other liabilities",2360.84,2432.726,2397.073,2154.782,2513.526
+87,Dividends payable,229.686,230.603,127.771,128.88,130.468
+88,Redeemable noncontrolling interests,9.612,58.662,58.788,9.234,9.119
+89,ARE stockholders' equity,17175.235,16639.302,15470.07,15734.092,15553.976
+90,Noncontrolling interests,4554.156,4420.314,3627.578,3620.414,3612.263
+91,"Total liabilities, NCI and equity (calc)",37623.629,37375.148,34081.835,34167.397,34632.226
+92,Gross assets (S01 p.16),43770.007,43791.893,40209.36,40561.055,41280.369
+93,Total debt at face (net debt + cash),13365.271,13665.219,12470.176,12584.401,12875.25
+95,Rental NOI (income from rentals - rental operations),512.846,496.615,496.329,428.871,435.874
+96,Cash rental NOI (ex SL rent and below-market/deferred revenue amort.),481.713,465.883,471.08,399.989,419.108
+97,NCI FFO as % of rental NOI,0.157669163842557,0.161565800469176,0.15699666954782,0.154351774776098,0.149887352767084
+98,Gross interest incurred (expense + capitalized),137.719,140.943,147.519,134.557,138.059
+99,"Recoveries per occupied RSF ($/RSF/yr, 2Q26 annualized)",,,,,21.009112675661
+100,"Fixed unrecovered opex per operating RSF ($/RSF/yr, after vacancy carry L29)",,,,,4.33972092364243

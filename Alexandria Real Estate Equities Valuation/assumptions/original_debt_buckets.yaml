@@ -1,0 +1,8 @@
+# Senior-note buckets as grouped in the original 1 October 2026 workbook ($ millions).
+# Retained only to reproduce and reconcile the original result.
+buckets:
+  - {label: "Notes due Jan-2027", face: 350.0, coupon: 0.0395, years: 0.3}
+  - {label: "Notes due Jan-2028", face: 425.0, coupon: 0.0395, years: 1.3}
+  - {label: "Notes due 2029-2033", face: 3200.0, coupon: 0.0355, years: 4.5}
+  - {label: "Notes due 2034-2045", face: 2900.0, coupon: 0.0475, years: 12}
+  - {label: "Notes due 2046+", face: 4005.742, coupon: 0.037, years: 25}
