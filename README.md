@@ -46,6 +46,14 @@ The pipeline was developed and validated on a full NBA game (GSW @ OKC, February
 
 ---
 
+### Agency MBS vs. Investment-Grade Corporates
+
+A one-year relative value study of agency mortgage-backed securities against investment-grade corporate bonds, covering prepayment-driven duration, probability-weighted scenario returns and break-even spread moves. In the base case, corporates lead by 35 basis points while mortgages have lower return dispersion.
+
+[View on GitHub](https://github.com/skamma21/Kammablogs/tree/main/Agency%20MBS%20vs%20IG%20Corporates)
+
+---
+
 ## Skills
 
 Python, Machine Learning, XGBoost, Computer Vision (YOLOv8), Financial Modeling, SQL, React, NumPy, Pandas, OpenCV, FFmpeg
