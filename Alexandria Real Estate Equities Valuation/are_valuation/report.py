@@ -225,7 +225,10 @@ def _funding_section(bundle, root):
           "source of new lab demand, remains weak. Only the bull case adds a demand response."),
         figure(root, "funding_and_fundamentals"),
         p("The table tests annual association between funding indicators and ARE's reported "
-          "results at lags of zero to two years."),
+          "results at lags of zero to two years. No consistent long-run series for biotech "
+          "venture funding, lab vacancy or leasing volume was available for redistribution, so "
+          "IPO counts and R&amp;D investment serve as proxies and those three are discussed "
+          "only with current cited datapoints."),
         table(rows, [WIDTH * w for w in (.2, .19, .07, .05, .1, .1, .17, .12)],
               note="Sources: Jay R. Ritter IPO data (Table 4g); FRED Y006RC1A027NBEA; ARE Forms "
                    "10-K. Bootstrap intervals resample years and ignore serial dependence."),

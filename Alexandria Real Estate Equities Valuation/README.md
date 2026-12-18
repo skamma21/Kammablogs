@@ -104,7 +104,9 @@ The tests read the recalculated workbook, so run both Excel steps before testing
   estimates.
 - The forecast starts from the 30 June 2026 balance sheet and holds working capital flat.
 - Peer FFO definitions and property mixes differ; peer AFFO is not compared.
-- Funding correlations use 10 to 17 annual observations.
+- Funding correlations use 10 to 17 annual observations. They use IPO counts and R&D investment as
+  proxies: no consistent long-run series for venture funding, lab vacancy or leasing volume was
+  available to redistribute.
 - The post-date update needs a $104mm interest calibration to match guidance.
 - The equity beta of 1.2 is an assumption.
 
